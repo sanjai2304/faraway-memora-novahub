@@ -941,57 +941,6 @@ A future production architecture could scale horizontally:
 
 ---
 
-# 🗺️ Future Roadmap
-
-## Phase 1 — Core Platform
-
-- [x] User authentication
-- [x] Profile management
-- [x] Memory management
-- [x] AI service layer
-- [x] RAG architecture
-- [x] Vector storage
-- [x] Family module
-
-## Phase 2 — Intelligent Memory
-
-- [ ] Automatic memory extraction
-- [ ] Memory importance scoring
-- [ ] Automatic categorization
-- [ ] Memory summarization
-- [ ] Memory relationships
-- [ ] Timeline generation
-
-## Phase 3 — Multimodal Memory
-
-- [ ] Image understanding
-- [ ] Video memory extraction
-- [ ] Advanced voice interaction
-- [ ] Speaker identification
-- [ ] OCR-based memory ingestion
-- [ ] Multimodal embeddings
-
-## Phase 4 — Digital Legacy
-
-- [ ] Personality modeling
-- [ ] Personalized conversational agent
-- [ ] Long-term behavioral patterns
-- [ ] Family memory graph
-- [ ] Legacy timeline
-- [ ] Controlled digital persona
-
-## Phase 5 — Production Platform
-
-- [ ] Cloud deployment
-- [ ] Horizontal scaling
-- [ ] Monitoring
-- [ ] Automated backups
-- [ ] Advanced privacy controls
-- [ ] Data export
-- [ ] Consent management
-- [ ] Enterprise-grade security
-
----
 
 # 🎯 Use Cases
 
